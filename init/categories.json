@@ -1,0 +1,65 @@
+[
+  {
+    "slug": "trekking",
+    "name": "Trekking",
+    "icon": "⛰️",
+    "description": "Forts, hill treks and hill walks",
+    "order": 1,
+    "showTrekSuitability": true,
+    "isActive": true
+  },
+  {
+    "slug": "temple",
+    "name": "Temples",
+    "icon": "🛕",
+    "description": "Temples and pilgrimage places",
+    "order": 2,
+    "showTrekSuitability": false,
+    "isActive": true
+  },
+  {
+    "slug": "garden",
+    "name": "Gardens",
+    "icon": "🌳",
+    "description": "Gardens and parks",
+    "order": 3,
+    "showTrekSuitability": false,
+    "isActive": true
+  },
+  {
+    "slug": "couple-points",
+    "name": "Couple Points",
+    "icon": "❤️",
+    "description": "Quiet, scenic spots for couples",
+    "order": 4,
+    "showTrekSuitability": false,
+    "isActive": true
+  },
+  {
+    "slug": "history-heritage",
+    "name": "History & Heritage",
+    "icon": "🏛️",
+    "description": "Forts, caves, palaces, museums",
+    "order": 5,
+    "showTrekSuitability": false,
+    "isActive": true
+  },
+  {
+    "slug": "nature-scenic",
+    "name": "Nature & Scenic",
+    "icon": "🌅",
+    "description": "Lakes, dams, waterfalls, viewpoints, hill stations",
+    "order": 6,
+    "showTrekSuitability": false,
+    "isActive": true
+  },
+  {
+    "slug": "other",
+    "name": "Other",
+    "icon": "📍",
+    "description": "City outings, zoo, villages and more",
+    "order": 7,
+    "showTrekSuitability": false,
+    "isActive": true
+  }
+]

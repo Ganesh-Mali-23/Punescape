@@ -1,0 +1,194 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --primary: #ff5a5f;
+  --primary-hover: #e0484d;
+  --dark: #1e293b;
+  --muted: #64748b;
+  --bg-light: #f8fafc;
+  --border: #e2e8f0;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+  background-color: var(--bg-light);
+  color: var(--dark);
+  line-height: 1.6;
+}
+
+/* Navbar */
+header .navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2.5rem;
+  background: #ffffff;
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+}
+
+header .navbar .brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: 800;
+  font-size: 1.35rem;
+  color: var(--primary);
+  text-decoration: none;
+}
+
+header .navbar .brand-icon {
+  font-size: 1.5rem;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--dark);
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: var(--primary);
+}
+
+/* Places Grid */
+.row {
+  row-gap: 1.75rem;
+  margin-top: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+/* Link Wrapper */
+a.places-link {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  text-decoration: none;
+  color: inherit;
+}
+
+a.places-link:hover {
+  color: inherit;
+}
+
+/* Place Card - Uniform Equal Sizing */
+.places-link .place-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  position: relative;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+  background-color: #ffffff;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.places-link:hover .place-card {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.1);
+}
+
+/* Place Image - Fixed uniform height */
+.place-card .card-img-top {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+  background-color: #e2e8f0;
+  flex-shrink: 0;
+}
+
+/* Image Overlay (Scoped to image height) */
+.place-card .card-img-overlay {
+  height: 220px;
+  pointer-events: none;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.45), transparent 70%);
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.places-link:hover .card-img-overlay {
+  opacity: 1;
+}
+
+/* Card Body */
+.place-card .card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  padding: 1.15rem 1.25rem;
+}
+
+/* Card Title - Single line with ellipsis */
+.place-card .card-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 0.4rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Card Location - Single line with ellipsis */
+.place-card .card-text:first-of-type {
+  color: var(--muted);
+  font-size: 0.88rem;
+  margin-bottom: 0.5rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Card Description - Clamped to 2 lines for uniform height */
+.place-card .card-text:last-of-type {
+  color: #475569;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  margin-bottom: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  height: 3em;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+  border-top: 1px solid var(--border);
+  background: #ffffff;
+}
+
+/* Responsive Layout */
+@media (max-width: 767px) {
+  .place-card .card-img-top,
+  .place-card .card-img-overlay {
+    height: 200px;
+  }
+
+  .place-card .card-body {
+    padding: 1rem;
+  }
+
+  header .navbar {
+    padding: 0.85rem 1.25rem;
+  }
+}

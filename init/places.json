@@ -1,0 +1,3730 @@
+[
+  {
+    "slug": "sinhagad-fort",
+    "name": "Sinhagad Fort",
+    "categories": [
+      "trekking",
+      "history-heritage"
+    ],
+    "tags": [
+      "fort",
+      "trekking",
+      "history",
+      "viewpoint"
+    ],
+    "description": "Historic fort associated with the Battle of Sinhagad and Tanaji Malusare.",
+    "highlights": [
+      "Fortifications",
+      "Sahyadri views",
+      "local food stalls"
+    ],
+    "location": {
+      "area": "Donje village, Haveli taluka, Pune district",
+      "mapQuery": "Sinhagad Fort Donje Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Road access may be possible when open; public transport to base plus trek",
+    "effort": {
+      "level": "easy-moderate",
+      "details": "No if upper road is open; otherwise walk/trek"
+    },
+    "trekSuitability": "everyone",
+    "duration": "2–4 hours",
+    "safetyNote": "Stay away from exposed edges; check whether the upper road is open.",
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourist-place/sinhagad/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "rajgad-fort",
+    "name": "Rajgad Fort",
+    "categories": [
+      "trekking",
+      "history-heritage"
+    ],
+    "tags": [
+      "fort",
+      "trekking",
+      "history",
+      "camping"
+    ],
+    "description": "Former Maratha capital with extensive ramparts and hilltop sections.",
+    "highlights": [
+      "Padmavati Machi",
+      "Sanjivani Machi",
+      "Suvela Machi",
+      "panoramic views"
+    ],
+    "location": {
+      "area": "Gunjavane/Pali base villages, Velhe region, Pune district",
+      "mapQuery": "Rajgad Fort Gunjavane Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Drive/public transport to base village, then trek",
+    "effort": {
+      "level": "moderate-challenging",
+      "details": "Yes for fort exploration"
+    },
+    "trekSuitability": "not_for_children_and_elders",
+    "duration": "Full day",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://maharashtratourism.gov.in/fort/rajgad/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "torna-fort-prachandagad",
+    "name": "Torna Fort (Prachandagad)",
+    "categories": [
+      "trekking",
+      "history-heritage"
+    ],
+    "tags": [
+      "fort",
+      "trekking",
+      "history"
+    ],
+    "description": "High hill fort and first fort captured by Shivaji Maharaj.",
+    "highlights": [
+      "High Sahyadri ridges",
+      "fort ruins",
+      "wide views"
+    ],
+    "location": {
+      "area": "Velhe region, Pune district",
+      "mapQuery": "Torna Fort Velhe Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Vehicle to base village, then trek",
+    "effort": {
+      "level": "challenging",
+      "details": "Yes"
+    },
+    "trekSuitability": "not_for_children_and_elders",
+    "duration": "Full day",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://maharashtratourism.gov.in/fort/torna/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "lohagad-fort",
+    "name": "Lohagad Fort",
+    "categories": [
+      "trekking",
+      "history-heritage"
+    ],
+    "tags": [
+      "fort",
+      "trekking",
+      "history",
+      "nature"
+    ],
+    "description": "Popular fort near Lonavala with stone steps and broad ramparts.",
+    "highlights": [
+      "Vinchu Kata ridge",
+      "fort gates",
+      "monsoon greenery"
+    ],
+    "location": {
+      "area": "Near Malavli, Lonavala region, Pune district",
+      "mapQuery": "Lohagad Fort Malavli",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Train to Malavli then walk/trek; or drive to permitted parking",
+    "effort": {
+      "level": "easy-moderate",
+      "details": "Walk/trek required from approach point"
+    },
+    "trekSuitability": "everyone",
+    "duration": "3–5 hours",
+    "safetyNote": "Slippery steps in monsoon.",
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://maharashtratourism.gov.in/fort/lohagad/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "visapur-fort",
+    "name": "Visapur Fort",
+    "categories": [
+      "trekking",
+      "history-heritage"
+    ],
+    "tags": [
+      "fort",
+      "trekking",
+      "nature",
+      "viewpoint"
+    ],
+    "description": "Higher, often more strenuous fort trek near Lohagad.",
+    "highlights": [
+      "Plateau",
+      "ramparts",
+      "seasonal streams"
+    ],
+    "location": {
+      "area": "Near Malavli, Lonavala region, Pune district",
+      "mapQuery": "Visapur Fort Malavli",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Drive to base then trek",
+    "effort": {
+      "level": "moderate-challenging",
+      "details": "Yes"
+    },
+    "trekSuitability": "not_for_children_and_elders",
+    "duration": "4–6 hours",
+    "safetyNote": "Slippery slopes in monsoon.",
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://maharashtratourism.gov.in/fort/lohagad/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified.",
+        "Source link is for Lohagad, not this fort - replace."
+      ]
+    }
+  },
+  {
+    "slug": "tikona-fort",
+    "name": "Tikona Fort",
+    "categories": [
+      "trekking",
+      "history-heritage"
+    ],
+    "tags": [
+      "fort",
+      "trekking",
+      "viewpoint"
+    ],
+    "description": "Triangular hill fort overlooking Pawna region.",
+    "highlights": [
+      "Steep steps",
+      "bastions",
+      "reservoir and hill views"
+    ],
+    "location": {
+      "area": "Tikona Peth, Maval taluka, Pune district",
+      "mapQuery": "Tikona Fort Tikona Peth",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Vehicle to base then trek",
+    "effort": {
+      "level": "moderate",
+      "details": "Yes to summit"
+    },
+    "trekSuitability": "not_for_children_and_elders",
+    "duration": "2–4 hours",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://maharashtratourism.gov.in/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "shivneri-fort",
+    "name": "Shivneri Fort",
+    "categories": [
+      "trekking",
+      "history-heritage"
+    ],
+    "tags": [
+      "fort",
+      "trekking",
+      "history",
+      "family"
+    ],
+    "description": "Historic fort near Junnar and birthplace of Chhatrapati Shivaji Maharaj.",
+    "highlights": [
+      "Seven gates",
+      "Shivai Devi Temple",
+      "water tanks"
+    ],
+    "location": {
+      "area": "Junnar, Pune district",
+      "mapQuery": "Shivneri Fort Junnar",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Bus/car to Junnar, then local transport and stair climb",
+    "effort": {
+      "level": "easy-moderate",
+      "details": "Stair climb/walk; not a wilderness trek"
+    },
+    "trekSuitability": "everyone",
+    "duration": "2–4 hours",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://maharashtratourism.gov.in/fort/shivneri/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "purandar-fort",
+    "name": "Purandar Fort",
+    "categories": [
+      "trekking",
+      "history-heritage"
+    ],
+    "tags": [
+      "fort",
+      "trekking",
+      "history",
+      "viewpoint"
+    ],
+    "description": "Historic hill fort associated with Maratha history and Sambhaji Maharaj.",
+    "highlights": [
+      "Upper/lower fortifications",
+      "Dilli Darwaza",
+      "valley views"
+    ],
+    "location": {
+      "area": "Near Narayanpur, Purandar taluka, Pune district",
+      "mapQuery": "Purandar Fort Narayanpur Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Vehicle or bus to Narayanpur/base, then walk/trek if permitted",
+    "effort": {
+      "level": "moderate",
+      "details": "Walking/trek from permitted access point"
+    },
+    "trekSuitability": "not_for_children_and_elders",
+    "duration": "3–5 hours",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://maharashtratourism.gov.in/fort/purandar/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified.",
+        "Part of the fort area is reported to be under military/NCC control - confirm which sections are open."
+      ]
+    }
+  },
+  {
+    "slug": "rajmachi-fort",
+    "name": "Rajmachi Fort",
+    "categories": [
+      "trekking",
+      "history-heritage"
+    ],
+    "tags": [
+      "fort",
+      "trekking",
+      "nature",
+      "camping"
+    ],
+    "description": "Twin hill forts above the Lonavala/Karjat region.",
+    "highlights": [
+      "Shrivardhan and Manaranjan forts",
+      "forest trails",
+      "valley views"
+    ],
+    "location": {
+      "area": "Udhewadi/Rajmachi village, Lonavala region",
+      "mapQuery": "Rajmachi Fort Udhewadi",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Long trek from route-dependent trailhead; vehicle access varies",
+    "effort": {
+      "level": "moderate-challenging",
+      "details": "Yes; route length varies greatly"
+    },
+    "trekSuitability": "not_for_children_and_elders",
+    "duration": "Full day",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://maharashtratourism.gov.in/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "korigad-fort",
+    "name": "Korigad Fort",
+    "categories": [
+      "trekking",
+      "history-heritage"
+    ],
+    "tags": [
+      "fort",
+      "trekking",
+      "viewpoint"
+    ],
+    "description": "Hill fort near Aamby Valley with ramparts and views.",
+    "highlights": [
+      "Fort walls",
+      "plateau ponds",
+      "valley scenery"
+    ],
+    "location": {
+      "area": "Peth Shahpur/Aamby Valley region, Pune district",
+      "mapQuery": "Korigad Fort Peth Shahpur",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Drive to base then trek/steps",
+    "effort": {
+      "level": "easy-moderate",
+      "details": "Yes"
+    },
+    "trekSuitability": "everyone",
+    "duration": "2–4 hours",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://maharashtratourism.gov.in/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "naneghat-pass",
+    "name": "Naneghat Pass",
+    "categories": [
+      "trekking",
+      "history-heritage"
+    ],
+    "tags": [
+      "trekking",
+      "history",
+      "viewpoint"
+    ],
+    "description": "Ancient trade pass with rock-cut inscriptions and escarpment views.",
+    "highlights": [
+      "Historic pass",
+      "caves/inscriptions",
+      "valley panorama"
+    ],
+    "location": {
+      "area": "Junnar region, Pune district",
+      "mapQuery": "Naneghat Pass Junnar",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Vehicle to trailhead then trek",
+    "effort": {
+      "level": "moderate",
+      "details": "Yes"
+    },
+    "trekSuitability": "not_for_children_and_elders",
+    "duration": "3–5 hours",
+    "safetyNote": "Exposed in poor weather.",
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://maharashtratourism.gov.in/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "andharban-forest-trail",
+    "name": "Andharban Forest Trail",
+    "categories": [
+      "trekking"
+    ],
+    "tags": [
+      "trekking",
+      "forest",
+      "nature"
+    ],
+    "description": "Forest trail through dense greenery and valley landscapes.",
+    "highlights": [
+      "Dense forest",
+      "seasonal streams",
+      "long walk"
+    ],
+    "location": {
+      "area": "Pimpri/Ambavane access region, Mulshi taluka",
+      "mapQuery": "Andharban Trek starting point Pimpri",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Vehicle to trailhead; use permitted/guided access where required",
+    "effort": {
+      "level": "moderate-challenging",
+      "details": "Yes"
+    },
+    "trekSuitability": "not_for_children_and_elders",
+    "duration": "Full day",
+    "safetyNote": "Slippery forest terrain; use permitted/guided access where required.",
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://maharashtratourism.gov.in/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "devkund-waterfall",
+    "name": "Devkund Waterfall",
+    "categories": [
+      "trekking",
+      "nature-scenic"
+    ],
+    "tags": [
+      "waterfall",
+      "trekking",
+      "nature"
+    ],
+    "description": "Forest waterfall reached by a trek near Bhira; access may be restricted.",
+    "highlights": [
+      "Forest approach",
+      "waterfall",
+      "scenic natural setting"
+    ],
+    "location": {
+      "area": "Bhira village, Raigad district (outside Pune district)",
+      "mapQuery": "Devkund Waterfall Bhira Maharashtra",
+      "geo": null,
+      "outsidePuneDistrict": true
+    },
+    "howToReach": "Vehicle to Bhira then trek; confirm authorised access",
+    "effort": {
+      "level": "moderate",
+      "details": "Yes"
+    },
+    "trekSuitability": "not_for_children_and_elders",
+    "duration": "Full day",
+    "safetyNote": "Streams and weather can be dangerous; confirm authorised access.",
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://maharashtratourism.gov.in/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified.",
+        "Access has been restricted at times - confirm before publishing."
+      ]
+    }
+  },
+  {
+    "slug": "duke-s-nose-nagphani",
+    "name": "Duke's Nose (Nagphani)",
+    "categories": [
+      "trekking"
+    ],
+    "tags": [
+      "trekking",
+      "viewpoint",
+      "adventure"
+    ],
+    "description": "Distinctive ridge near Khandala with valley views.",
+    "highlights": [
+      "Cliff-shaped ridge",
+      "valley panorama",
+      "organised adventure activities may be available"
+    ],
+    "location": {
+      "area": "Khandala/Lonavala region",
+      "mapQuery": "Dukes Nose Nagphani Khandala",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Vehicle to trailhead then trek",
+    "effort": {
+      "level": "moderate",
+      "details": "Yes for viewpoint"
+    },
+    "trekSuitability": "not_for_children_and_elders",
+    "duration": "3–5 hours",
+    "safetyNote": "Exposed cliff edges; technical climbing is for experts only.",
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://maharashtratourism.gov.in/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "parvati-hill-and-temples",
+    "name": "Parvati Hill and Temples",
+    "categories": [
+      "temple",
+      "history-heritage"
+    ],
+    "tags": [
+      "hill",
+      "temple",
+      "viewpoint",
+      "history"
+    ],
+    "description": "Historic hilltop temple complex with panoramic city views.",
+    "highlights": [
+      "Parvati/Devdeveshwar temples",
+      "city panorama",
+      "small museum"
+    ],
+    "location": {
+      "area": "Parvati Paytha, Pune",
+      "mapQuery": "Parvati Hill Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Road to base then staircase climb",
+    "effort": {
+      "level": "easy-moderate",
+      "details": "Steps required; no long trek"
+    },
+    "trekSuitability": null,
+    "duration": "1–2 hours",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourism/religious-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "baner-hill",
+    "name": "Baner Hill",
+    "categories": [
+      "trekking"
+    ],
+    "tags": [
+      "hill",
+      "nature",
+      "viewpoint",
+      "walking"
+    ],
+    "description": "Urban hill trail for short hikes and city views.",
+    "highlights": [
+      "Short trails",
+      "ridgelines",
+      "sunrise/sunset scenery"
+    ],
+    "location": {
+      "area": "Baner-Pashan area, Pune",
+      "mapQuery": "Baner Hill Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Walk from trailhead; limited roadside parking may vary",
+    "effort": {
+      "level": "easy-moderate",
+      "details": "Short hike/walk"
+    },
+    "trekSuitability": "everyone",
+    "duration": "1–2 hours",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourist-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "vetal-tekdi-arai-hill",
+    "name": "Vetal Tekdi / ARAI Hill",
+    "categories": [
+      "trekking"
+    ],
+    "tags": [
+      "hill",
+      "nature",
+      "walking",
+      "viewpoint"
+    ],
+    "description": "Green urban hill area with walking trails and city views.",
+    "highlights": [
+      "Nature trails",
+      "vegetation",
+      "city panorama"
+    ],
+    "location": {
+      "area": "Pashan/Kothrud/A.R.A.I. Hill area, Pune",
+      "mapQuery": "Vetal Tekdi Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Walk from designated trailhead",
+    "effort": {
+      "level": "easy-moderate",
+      "details": "Short hike/walk"
+    },
+    "trekSuitability": "everyone",
+    "duration": "1–2 hours",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourist-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "taljai-hill",
+    "name": "Taljai Hill",
+    "categories": [
+      "trekking",
+      "nature-scenic"
+    ],
+    "tags": [
+      "hill",
+      "nature",
+      "walking",
+      "birdwatching"
+    ],
+    "description": "Tree-covered urban hill and walking area in southern Pune.",
+    "highlights": [
+      "Green trails",
+      "birds",
+      "city views"
+    ],
+    "location": {
+      "area": "Taljai, Sahakarnagar, Pune",
+      "mapQuery": "Taljai Hill Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Walk from trailhead; vehicle to nearby road",
+    "effort": {
+      "level": "easy-moderate",
+      "details": "Short hill walk"
+    },
+    "trekSuitability": "everyone",
+    "duration": "1–2 hours",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourist-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "pashan-lake",
+    "name": "Pashan Lake",
+    "categories": [
+      "nature-scenic"
+    ],
+    "tags": [
+      "lake",
+      "nature",
+      "birdwatching"
+    ],
+    "description": "Urban lake and birdwatching area; access depends on public paths open.",
+    "highlights": [
+      "Seasonal birds",
+      "quiet views",
+      "photography"
+    ],
+    "location": {
+      "area": "Pashan, Pune",
+      "mapQuery": "Pashan Lake Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Vehicle/taxi to public access, then walk",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "90 minutes",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourist-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "khadakwasla-dam-view-area",
+    "name": "Khadakwasla Dam View Area",
+    "categories": [
+      "couple-points",
+      "nature-scenic"
+    ],
+    "tags": [
+      "dam",
+      "lake",
+      "scenic-drive",
+      "picnic"
+    ],
+    "description": "Reservoir and roadside scenic area west of Pune.",
+    "highlights": [
+      "Reservoir views",
+      "evening drive",
+      "near Sinhagad/Panshet route"
+    ],
+    "location": {
+      "area": "Khadakwasla, Pune",
+      "mapQuery": "Khadakwasla Dam Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Bus, taxi or private vehicle",
+    "effort": {
+      "level": "easy",
+      "details": "No trek for public viewpoints"
+    },
+    "trekSuitability": null,
+    "duration": "90 minutes",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourist-place/khadakwasala-dam/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "panshet-reservoir",
+    "name": "Panshet Reservoir",
+    "categories": [
+      "couple-points",
+      "nature-scenic"
+    ],
+    "tags": [
+      "dam",
+      "lake",
+      "nature",
+      "water-activities"
+    ],
+    "description": "Reservoir region for scenic drives and seasonal authorised water activities.",
+    "highlights": [
+      "Lake and hills",
+      "boating/water activities where available"
+    ],
+    "location": {
+      "area": "Panshet, Pune district",
+      "mapQuery": "Panshet Dam Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Private vehicle or taxi; public transport options vary",
+    "effort": {
+      "level": "easy",
+      "details": "No trek for roadside views"
+    },
+    "trekSuitability": null,
+    "duration": "2–4 hours",
+    "safetyNote": "Use only authorised water-activity facilities.",
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourist-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "varasgaon-reservoir",
+    "name": "Varasgaon Reservoir",
+    "categories": [
+      "nature-scenic"
+    ],
+    "tags": [
+      "dam",
+      "lake",
+      "nature",
+      "scenic-drive"
+    ],
+    "description": "Reservoir landscape and hill scenery; not all shoreline is public or safe.",
+    "highlights": [
+      "Green hills",
+      "reservoir views",
+      "photography"
+    ],
+    "location": {
+      "area": "Varasgaon, Pune district",
+      "mapQuery": "Varasgaon Dam Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Private vehicle/taxi to verified public viewpoint",
+    "effort": {
+      "level": "easy",
+      "details": "No trek for roadside viewpoints"
+    },
+    "trekSuitability": null,
+    "duration": "1–2 hours",
+    "safetyNote": "Not all shoreline is public or safe; stay at safe viewpoints.",
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourist-place/khadakwasala-dam/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "mulshi-lake-and-dam-region",
+    "name": "Mulshi Lake and Dam Region",
+    "categories": [
+      "couple-points",
+      "nature-scenic"
+    ],
+    "tags": [
+      "lake",
+      "nature",
+      "scenic-drive",
+      "weekend"
+    ],
+    "description": "Reservoir, forested hills and countryside roads west of Pune.",
+    "highlights": [
+      "Lake scenery",
+      "monsoon greenery",
+      "nearby resorts"
+    ],
+    "location": {
+      "area": "Mulshi taluka, Pune district",
+      "mapQuery": "Mulshi Dam Pune district",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Private vehicle/taxi; local transit options vary",
+    "effort": {
+      "level": "easy",
+      "details": "No trek for road viewpoints"
+    },
+    "trekSuitability": null,
+    "duration": "Half day",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://maharashtratourism.gov.in/districts/pune/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "tamhini-ghat",
+    "name": "Tamhini Ghat",
+    "categories": [
+      "nature-scenic"
+    ],
+    "tags": [
+      "scenic-drive",
+      "waterfall",
+      "nature",
+      "viewpoint"
+    ],
+    "description": "Mountain pass with forested slopes and seasonal waterfalls.",
+    "highlights": [
+      "Monsoon greenery",
+      "cascades",
+      "winding mountain road"
+    ],
+    "location": {
+      "area": "Tamhini Ghat, Mulshi region toward Konkan",
+      "mapQuery": "Tamhini Ghat Maharashtra",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Private vehicle or organised tour",
+    "effort": {
+      "level": "easy",
+      "details": "No trek for roadside views; trails vary"
+    },
+    "trekSuitability": null,
+    "duration": "Half day",
+    "safetyNote": "Avoid waterfall edges; roadside stops need care.",
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://maharashtratourism.gov.in/districts/pune/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "pawna-lake",
+    "name": "Pawna Lake",
+    "categories": [
+      "couple-points",
+      "nature-scenic"
+    ],
+    "tags": [
+      "lake",
+      "camping",
+      "couple-outing",
+      "nature"
+    ],
+    "description": "Reservoir with hill views and managed campsites; shoreline areas may be private.",
+    "highlights": [
+      "Sunset views",
+      "camping",
+      "nearby forts"
+    ],
+    "location": {
+      "area": "Pawna reservoir, Maval taluka, Pune district",
+      "mapQuery": "Pawna Lake Maharashtra",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Private vehicle/taxi or campsite transfer",
+    "effort": {
+      "level": "easy",
+      "details": "No trek at managed campsites; nearby forts require trekking"
+    },
+    "trekSuitability": null,
+    "duration": "Half day",
+    "safetyNote": "Shoreline may be private; use legal, managed campsites.",
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://maharashtratourism.gov.in/districts/pune/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "lonavala-hill-station",
+    "name": "Lonavala Hill Station",
+    "categories": [
+      "couple-points",
+      "nature-scenic"
+    ],
+    "tags": [
+      "hill-station",
+      "weekend",
+      "shopping",
+      "nature"
+    ],
+    "description": "Hill station with viewpoints, lakes, caves, forts and chikki shops.",
+    "highlights": [
+      "Tiger Point",
+      "caves",
+      "forts",
+      "seasonal waterfalls"
+    ],
+    "location": {
+      "area": "Lonavala, Pune district",
+      "mapQuery": "Lonavala Maharashtra",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Train, bus, private vehicle or taxi",
+    "effort": {
+      "level": "easy",
+      "details": "No trek in town; nearby forts need walks/treks"
+    },
+    "trekSuitability": null,
+    "duration": "Full day",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourist-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "tiger-point-lonavala",
+    "name": "Tiger Point, Lonavala",
+    "categories": [
+      "couple-points",
+      "nature-scenic"
+    ],
+    "tags": [
+      "viewpoint",
+      "nature",
+      "couple-outing"
+    ],
+    "description": "Popular valley viewpoint near Lonavala.",
+    "highlights": [
+      "Valley views",
+      "monsoon clouds when safe",
+      "nearby attractions"
+    ],
+    "location": {
+      "area": "Aamby Valley Road, Lonavala",
+      "mapQuery": "Tiger Point Lonavala",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Private vehicle or taxi",
+    "effort": {
+      "level": "easy",
+      "details": "Usually short walk from parking"
+    },
+    "trekSuitability": null,
+    "duration": "60 minutes",
+    "safetyNote": "High cliff-edge risk; stay behind barriers.",
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourist-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "bhushi-dam",
+    "name": "Bhushi Dam",
+    "categories": [
+      "nature-scenic"
+    ],
+    "tags": [
+      "seasonal-water-spot",
+      "nature",
+      "day-trip"
+    ],
+    "description": "Seasonal monsoon outing near Lonavala; water levels and access can change rapidly.",
+    "highlights": [
+      "Flowing water in season",
+      "nearby Lonavala attractions"
+    ],
+    "location": {
+      "area": "Near Lonavala, Pune district",
+      "mapQuery": "Bhushi Dam Lonavala",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Train to Lonavala then local transport, or private vehicle",
+    "effort": {
+      "level": "easy",
+      "details": "No long trek; walking/steps near water"
+    },
+    "trekSuitability": null,
+    "duration": "1–2 hours",
+    "safetyNote": "High water flow can be dangerous; visit only when officially open.",
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourist-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified.",
+        "Access/entry has been restricted at times - confirm before publishing."
+      ]
+    }
+  },
+  {
+    "slug": "pune-okayama-friendship-garden",
+    "name": "Pune Okayama Friendship Garden",
+    "categories": [
+      "garden",
+      "couple-points"
+    ],
+    "tags": [
+      "garden",
+      "family",
+      "couple-outing",
+      "nature"
+    ],
+    "description": "Japanese-style landscaped garden with water features and walking paths.",
+    "highlights": [
+      "Japanese-inspired landscaping",
+      "ponds/streams",
+      "photography"
+    ],
+    "location": {
+      "area": "Sinhagad Road, Dattawadi, Pune",
+      "mapQuery": "Pune Okayama Friendship Garden Dattawadi Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "City bus, auto/taxi or private vehicle",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "1–2 hours",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://maharashtratourism.gov.in/districts/pune/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "empress-botanical-garden",
+    "name": "Empress Botanical Garden",
+    "categories": [
+      "garden"
+    ],
+    "tags": [
+      "garden",
+      "botanical",
+      "family"
+    ],
+    "description": "Large botanical garden with mature trees and a variety of plants.",
+    "highlights": [
+      "Botanical collections",
+      "lawns",
+      "seasonal displays"
+    ],
+    "location": {
+      "area": "Pune-Solapur Road, Pune Cantonment",
+      "mapQuery": "Empress Botanical Garden Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "City bus, auto/taxi or private vehicle",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "1–2 hours",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourist-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "sarasbaug-and-talyatala-ganapati",
+    "name": "Sarasbaug and Talyatala Ganapati",
+    "categories": [
+      "temple",
+      "garden",
+      "history-heritage"
+    ],
+    "tags": [
+      "garden",
+      "temple",
+      "family",
+      "history"
+    ],
+    "description": "Popular garden near Swargate with a lake-surrounded hillock and Ganapati temple.",
+    "highlights": [
+      "Talyatala Ganapati",
+      "lawns",
+      "central location"
+    ],
+    "location": {
+      "area": "Sarasbaug, Swargate, Pune",
+      "mapQuery": "Sarasbaug Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Bus, auto/taxi or private vehicle",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "90 minutes",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourist-place/sarasbaug-peshve-park/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "chhatrapati-sambhaji-maharaj-garden",
+    "name": "Chhatrapati Sambhaji Maharaj Garden",
+    "categories": [
+      "garden"
+    ],
+    "tags": [
+      "garden",
+      "family",
+      "city-park"
+    ],
+    "description": "Central city garden near Jangali Maharaj Road.",
+    "highlights": [
+      "Green space",
+      "central location",
+      "nearby JM Road"
+    ],
+    "location": {
+      "area": "Jangali Maharaj Road, Shivajinagar, Pune",
+      "mapQuery": "Chhatrapati Sambhaji Maharaj Garden Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Bus, auto/taxi or walk",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "60 minutes",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourist-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "rajiv-gandhi-zoological-park",
+    "name": "Rajiv Gandhi Zoological Park",
+    "categories": [
+      "other"
+    ],
+    "tags": [
+      "zoo",
+      "family",
+      "wildlife"
+    ],
+    "description": "Zoo and wildlife park at Katraj with mammals, birds, reptiles and lake area.",
+    "highlights": [
+      "Wildlife exhibits",
+      "reptile section",
+      "educational visit"
+    ],
+    "location": {
+      "area": "Katraj, Pune",
+      "mapQuery": "Rajiv Gandhi Zoological Park Katraj Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Bus, auto/taxi or private vehicle",
+    "effort": {
+      "level": "easy-moderate",
+      "details": "No trek, but considerable walking"
+    },
+    "trekSuitability": null,
+    "duration": "2–4 hours",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourist-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "shaniwar-wada",
+    "name": "Shaniwar Wada",
+    "categories": [
+      "history-heritage"
+    ],
+    "tags": [
+      "history",
+      "heritage",
+      "architecture"
+    ],
+    "description": "Peshwa-era fortification and palace complex, one of Pune's main historic landmarks.",
+    "highlights": [
+      "Delhi Darwaza",
+      "fort walls",
+      "possible light-and-sound show"
+    ],
+    "location": {
+      "area": "Shaniwar Peth, central Pune",
+      "mapQuery": "Shaniwar Wada Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Walk, bus, auto/taxi or private vehicle to nearby parking",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "1–2 hours",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourist-place/shaniwarwada/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "aga-khan-palace",
+    "name": "Aga Khan Palace",
+    "categories": [
+      "garden",
+      "history-heritage"
+    ],
+    "tags": [
+      "history",
+      "museum",
+      "heritage",
+      "garden"
+    ],
+    "description": "Historic palace associated with Mahatma Gandhi, Kasturba Gandhi and the Quit India Movement.",
+    "highlights": [
+      "Memorials",
+      "arches",
+      "lawns",
+      "freedom movement history"
+    ],
+    "location": {
+      "area": "Nagar Road, Yerawada, Pune",
+      "mapQuery": "Aga Khan Palace Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Bus, auto/taxi or private vehicle",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "1–2 hours",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourist-place/aagakhan-palace/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "lal-mahal",
+    "name": "Lal Mahal",
+    "categories": [
+      "history-heritage"
+    ],
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "description": "Historic red palace associated with Shivaji Maharaj and Pune's Maratha history.",
+    "highlights": [
+      "Central old-city landmark",
+      "can combine with Shaniwar Wada"
+    ],
+    "location": {
+      "area": "Kasba Peth, Pune",
+      "mapQuery": "Lal Mahal Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Walk from old-city attractions, bus or auto/taxi",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "60 minutes",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourist-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "raja-dinkar-kelkar-museum",
+    "name": "Raja Dinkar Kelkar Museum",
+    "categories": [
+      "history-heritage"
+    ],
+    "tags": [
+      "museum",
+      "history",
+      "culture",
+      "indoor"
+    ],
+    "description": "Museum of Indian decorative arts and everyday objects.",
+    "highlights": [
+      "Traditional artifacts",
+      "instruments",
+      "crafts and household objects"
+    ],
+    "location": {
+      "area": "Bajirao Road, Shukrawar Peth, Pune",
+      "mapQuery": "Raja Dinkar Kelkar Museum Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Bus, auto/taxi or private vehicle to nearby parking",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "1.5–3 hours",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourist-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "pataleshwar-cave-temple",
+    "name": "Pataleshwar Cave Temple",
+    "categories": [
+      "temple",
+      "history-heritage"
+    ],
+    "tags": [
+      "temple",
+      "history",
+      "rock-cut-architecture"
+    ],
+    "description": "Rock-cut cave temple in central Pune associated with the Rashtrakuta period.",
+    "highlights": [
+      "Rock-cut shrine",
+      "stone pillars",
+      "central location"
+    ],
+    "location": {
+      "area": "Jangali Maharaj Road, Shivajinagar, Pune",
+      "mapQuery": "Pataleshwar Cave Temple Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Walk, bus or auto/taxi",
+    "effort": {
+      "level": "easy",
+      "details": "No trek; short walk/steps"
+    },
+    "trekSuitability": null,
+    "duration": "60 minutes",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://maharashtratourism.gov.in/districts/pune/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "mahadji-shinde-chhatri",
+    "name": "Mahadji Shinde Chhatri",
+    "categories": [
+      "history-heritage"
+    ],
+    "tags": [
+      "history",
+      "architecture",
+      "heritage"
+    ],
+    "description": "Memorial complex dedicated to Maratha leader Mahadji Shinde.",
+    "highlights": [
+      "Ornate architecture",
+      "carved details",
+      "memorial setting"
+    ],
+    "location": {
+      "area": "Wanawadi, Pune",
+      "mapQuery": "Mahadji Shinde Chhatri Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Bus, auto/taxi or private vehicle",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "60 minutes",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://gsda.maharashtra.gov.in/en-pune-district/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "national-war-memorial-southern-command",
+    "name": "National War Memorial Southern Command",
+    "categories": [
+      "history-heritage"
+    ],
+    "tags": [
+      "history",
+      "military-heritage",
+      "museum"
+    ],
+    "description": "Military memorial honouring Indian armed forces personnel.",
+    "highlights": [
+      "Memorial",
+      "military displays",
+      "educational visit"
+    ],
+    "location": {
+      "area": "Prince of Wales Drive, Ghorpadi, Pune",
+      "mapQuery": "National War Memorial Southern Command Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Bus, auto/taxi or private vehicle",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "1–2 hours",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourist-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "dagdusheth-halwai-ganpati-temple",
+    "name": "Dagdusheth Halwai Ganpati Temple",
+    "categories": [
+      "temple"
+    ],
+    "tags": [
+      "temple",
+      "religious",
+      "culture"
+    ],
+    "description": "Famous Ganapati temple known for its decorated idol and Ganesh festival traditions.",
+    "highlights": [
+      "Ganapati darshan",
+      "festival decorations",
+      "central old-city location"
+    ],
+    "location": {
+      "area": "Budhwar Peth, Pune",
+      "mapQuery": "Dagdusheth Halwai Ganpati Temple Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Walk, bus or auto/taxi",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "90 minutes",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://maharashtratourism.gov.in/districts/pune/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "kasba-ganapati-temple",
+    "name": "Kasba Ganapati Temple",
+    "categories": [
+      "temple",
+      "history-heritage"
+    ],
+    "tags": [
+      "temple",
+      "religious",
+      "history"
+    ],
+    "description": "Pune's gramadevata temple and prominent Ganesh festival landmark.",
+    "highlights": [
+      "Historic city temple",
+      "near Lal Mahal"
+    ],
+    "location": {
+      "area": "Kasba Peth, Pune",
+      "mapQuery": "Kasba Ganpati Temple Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Walk, bus or auto/taxi",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "45 minutes",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourism/religious-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "chaturshringi-temple",
+    "name": "Chaturshringi Temple",
+    "categories": [
+      "temple"
+    ],
+    "tags": [
+      "temple",
+      "hill",
+      "religious"
+    ],
+    "description": "Hill-slope temple dedicated to Goddess Chaturshringi.",
+    "highlights": [
+      "Hillside temple",
+      "stairs",
+      "Navratri celebrations"
+    ],
+    "location": {
+      "area": "Senapati Bapat Road, Pune",
+      "mapQuery": "Chaturshringi Temple Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Bus, auto/taxi or private vehicle then steps",
+    "effort": {
+      "level": "easy-moderate",
+      "details": "Stair climb, not a long trek"
+    },
+    "trekSuitability": null,
+    "duration": "90 minutes",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourism/religious-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "omkareshwar-temple",
+    "name": "Omkareshwar Temple",
+    "categories": [
+      "temple",
+      "history-heritage"
+    ],
+    "tags": [
+      "temple",
+      "history",
+      "architecture"
+    ],
+    "description": "Historic Shiva temple near the Mutha River in central Pune.",
+    "highlights": [
+      "Traditional temple architecture",
+      "river-side setting"
+    ],
+    "location": {
+      "area": "Shaniwar Peth, Pune",
+      "mapQuery": "Omkareshwar Temple Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Walk, bus or auto/taxi",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "45 minutes",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourism/religious-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "iskcon-nvcc-pune",
+    "name": "ISKCON NVCC Pune",
+    "categories": [
+      "temple"
+    ],
+    "tags": [
+      "temple",
+      "religious",
+      "architecture",
+      "family"
+    ],
+    "description": "Large Krishna temple complex in Kondhwa with devotional spaces and scheduled activities.",
+    "highlights": [
+      "Krishna temple",
+      "devotional programs",
+      "festivals"
+    ],
+    "location": {
+      "area": "Katraj-Kondhwa Road, Tilekar Nagar, Kondhwa Budruk, Pune",
+      "mapQuery": "ISKCON NVCC Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Private vehicle, taxi or bus to nearby area",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "1–2 hours",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourism/religious-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "baps-swaminarayan-mandir-narhe",
+    "name": "BAPS Swaminarayan Mandir, Narhe",
+    "categories": [
+      "temple"
+    ],
+    "tags": [
+      "temple",
+      "religious",
+      "architecture"
+    ],
+    "description": "Swaminarayan temple complex known for devotional spaces and temple architecture.",
+    "highlights": [
+      "Temple architecture",
+      "daily darshan sessions",
+      "religious programs"
+    ],
+    "location": {
+      "area": "Narhe-Ambegaon Road, Narhe, Pune",
+      "mapQuery": "BAPS Swaminarayan Mandir Narhe Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Private vehicle, taxi or bus to nearby area",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "90 minutes",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourism/religious-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "alandi-sant-dnyaneshwar-samadhi",
+    "name": "Alandi – Sant Dnyaneshwar Samadhi",
+    "categories": [
+      "temple"
+    ],
+    "tags": [
+      "temple",
+      "pilgrimage",
+      "culture"
+    ],
+    "description": "Important pilgrimage town associated with Sant Dnyaneshwar Maharaj.",
+    "highlights": [
+      "Samadhi temple",
+      "Indrayani river ghats",
+      "Warkari tradition"
+    ],
+    "location": {
+      "area": "Alandi, Pune district",
+      "mapQuery": "Sant Dnyaneshwar Maharaj Samadhi Alandi",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Bus, private vehicle or taxi",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "2–3 hours",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourism/religious-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "dehu-sant-tukaram-temple",
+    "name": "Dehu – Sant Tukaram Temple",
+    "categories": [
+      "temple"
+    ],
+    "tags": [
+      "temple",
+      "pilgrimage",
+      "culture"
+    ],
+    "description": "Pilgrimage town associated with Sant Tukaram Maharaj and the Warkari tradition.",
+    "highlights": [
+      "Temple",
+      "devotional heritage",
+      "Indrayani river area"
+    ],
+    "location": {
+      "area": "Dehu, Pune district",
+      "mapQuery": "Sant Tukaram Maharaj Temple Dehu",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Bus, private vehicle or taxi",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "1–2 hours",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourism/religious-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "jejuri-khandoba-temple",
+    "name": "Jejuri Khandoba Temple",
+    "categories": [
+      "temple"
+    ],
+    "tags": [
+      "temple",
+      "pilgrimage",
+      "hill",
+      "culture"
+    ],
+    "description": "Famous hill temple dedicated to Khandoba, known for turmeric traditions.",
+    "highlights": [
+      "Hilltop temple",
+      "bhandara turmeric",
+      "staircase and views"
+    ],
+    "location": {
+      "area": "Jejuri, Purandar taluka, Pune district",
+      "mapQuery": "Khandoba Temple Jejuri Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Train/bus to Jejuri, car or taxi; stair climb",
+    "effort": {
+      "level": "moderate",
+      "details": "Stair climb"
+    },
+    "trekSuitability": null,
+    "duration": "1.5–3 hours",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourism/religious-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "bhimashankar-jyotirlinga-temple",
+    "name": "Bhimashankar Jyotirlinga Temple",
+    "categories": [
+      "temple"
+    ],
+    "tags": [
+      "temple",
+      "pilgrimage",
+      "forest",
+      "nature"
+    ],
+    "description": "Jyotirlinga shrine in a forested Western Ghats setting.",
+    "highlights": [
+      "Jyotirlinga",
+      "forest region",
+      "nearby nature walks subject to rules"
+    ],
+    "location": {
+      "area": "Bhimashankar, Khed taluka, Pune district",
+      "mapQuery": "Bhimashankar Jyotirlinga Temple Maharashtra",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "State bus, private vehicle or taxi",
+    "effort": {
+      "level": "easy",
+      "details": "No trek for temple; nearby trails are separate"
+    },
+    "trekSuitability": null,
+    "duration": "Full day",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourism/religious-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "morgaon-moreshwar-ganapati",
+    "name": "Morgaon Moreshwar Ganapati",
+    "categories": [
+      "temple"
+    ],
+    "tags": [
+      "temple",
+      "pilgrimage",
+      "ashtavinayak"
+    ],
+    "description": "Key Ashtavinayak pilgrimage temple dedicated to Ganapati.",
+    "highlights": [
+      "Historic temple",
+      "pilgrimage circuit stop"
+    ],
+    "location": {
+      "area": "Morgaon, Baramati taluka, Pune district",
+      "mapQuery": "Moreshwar Ganpati Temple Morgaon",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Private vehicle, bus or taxi",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "90 minutes",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourism/religious-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "theur-chintamani-ganapati",
+    "name": "Theur Chintamani Ganapati",
+    "categories": [
+      "temple"
+    ],
+    "tags": [
+      "temple",
+      "pilgrimage",
+      "ashtavinayak"
+    ],
+    "description": "Ashtavinayak temple dedicated to Chintamani Ganapati.",
+    "highlights": [
+      "Pilgrimage",
+      "historic temple"
+    ],
+    "location": {
+      "area": "Theur, Haveli taluka, Pune district",
+      "mapQuery": "Chintamani Ganpati Temple Theur Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Private vehicle, bus or taxi",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "90 minutes",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourism/religious-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "ranjangaon-mahaganapati",
+    "name": "Ranjangaon Mahaganapati",
+    "categories": [
+      "temple"
+    ],
+    "tags": [
+      "temple",
+      "pilgrimage",
+      "ashtavinayak"
+    ],
+    "description": "Ashtavinayak temple dedicated to Mahaganapati.",
+    "highlights": [
+      "Pilgrimage",
+      "religious architecture"
+    ],
+    "location": {
+      "area": "Ranjangaon, Shirur taluka, Pune district",
+      "mapQuery": "Mahaganapati Temple Ranjangaon Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Private vehicle, bus or taxi",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "90 minutes",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourism/religious-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "karla-caves",
+    "name": "Karla Caves",
+    "categories": [
+      "history-heritage"
+    ],
+    "tags": [
+      "caves",
+      "history",
+      "architecture",
+      "heritage"
+    ],
+    "description": "Ancient Buddhist rock-cut cave complex near Lonavala, best known for its large chaitya hall.",
+    "highlights": [
+      "Great Chaitya",
+      "rock-cut pillars",
+      "Buddhist architecture"
+    ],
+    "location": {
+      "area": "Karli village near Lonavala, Pune district",
+      "mapQuery": "Karla Caves Karli Lonavala",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Vehicle or train/bus to Lonavala then local transport and steps",
+    "effort": {
+      "level": "easy-moderate",
+      "details": "Stair climb; no long wilderness trek"
+    },
+    "trekSuitability": null,
+    "duration": "1–2 hours",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://aai-portal.maharashtratourism.gov.in/tourist-intrests/caves/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "bhaja-caves",
+    "name": "Bhaja Caves",
+    "categories": [
+      "history-heritage"
+    ],
+    "tags": [
+      "caves",
+      "history",
+      "architecture",
+      "walk"
+    ],
+    "description": "Ancient Buddhist rock-cut caves near Malavli.",
+    "highlights": [
+      "Caves and stupas",
+      "historic Buddhist architecture"
+    ],
+    "location": {
+      "area": "Near Malavli, Lonavala region, Pune district",
+      "mapQuery": "Bhaja Caves Malavli Maharashtra",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Train to Malavli then walk, or vehicle and stairs",
+    "effort": {
+      "level": "easy-moderate",
+      "details": "Stair climb/walk"
+    },
+    "trekSuitability": null,
+    "duration": "1–2 hours",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://maharashtratourism.gov.in/fort/lohagad/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified.",
+        "Source link is for Lohagad Fort - replace with a page about Bhaja Caves."
+      ]
+    }
+  },
+  {
+    "slug": "bedse-caves",
+    "name": "Bedse Caves",
+    "categories": [
+      "history-heritage"
+    ],
+    "tags": [
+      "caves",
+      "history",
+      "architecture",
+      "walk"
+    ],
+    "description": "Buddhist rock-cut caves in Maval, often quieter than nearby cave sites.",
+    "highlights": [
+      "Chaitya",
+      "carved pillars",
+      "historic architecture"
+    ],
+    "location": {
+      "area": "Bedse village, Maval taluka, Pune district",
+      "mapQuery": "Bedse Caves Maval Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Vehicle to village then walk/steps",
+    "effort": {
+      "level": "easy-moderate",
+      "details": "Short climb"
+    },
+    "trekSuitability": null,
+    "duration": "1–2 hours",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://aai-portal.maharashtratourism.gov.in/tourist-intrests/caves/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified.",
+        "Duration was \"5 hours\" in source (looks wrong for a short climb); corrected to 1-2 hours - confirm."
+      ]
+    }
+  },
+  {
+    "slug": "junnar-buddhist-caves",
+    "name": "Junnar Buddhist Caves",
+    "categories": [
+      "history-heritage"
+    ],
+    "tags": [
+      "caves",
+      "history",
+      "architecture"
+    ],
+    "description": "Multiple ancient Buddhist cave complexes around Junnar.",
+    "highlights": [
+      "Rock-cut caves",
+      "inscriptions/architecture",
+      "can combine with Shivneri"
+    ],
+    "location": {
+      "area": "Junnar region, Pune district; several separate sites",
+      "mapQuery": "Junnar Buddhist Caves Pune district",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Vehicle between sites; stairs/walk at individual locations",
+    "effort": {
+      "level": "easy-moderate",
+      "details": "Some sites require steps/walking"
+    },
+    "trekSuitability": null,
+    "duration": "Half day",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://maharashtratourism.gov.in/fort/shivneri/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified.",
+        "Source link is for Shivneri - replace with a page about the caves."
+      ]
+    }
+  },
+  {
+    "slug": "narayaneshwar-temple-narayanpur-region",
+    "name": "Narayaneshwar Temple, Narayanpur region",
+    "categories": [
+      "temple",
+      "history-heritage"
+    ],
+    "tags": [
+      "temple",
+      "history",
+      "architecture"
+    ],
+    "description": "Historic temple in the Narayanpur/Purandar region.",
+    "highlights": [
+      "Traditional architecture",
+      "regional religious heritage"
+    ],
+    "location": {
+      "area": "Narayanpur region, Purandar taluka, Pune district",
+      "mapQuery": "Narayaneshwar Temple Narayanpur Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Private vehicle or bus/taxi to Narayanpur",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "60 minutes",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://maharashtratourism.gov.in/fort/purandar/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified.",
+        "Source link is for Purandar Fort - replace."
+      ]
+    }
+  },
+  {
+    "slug": "prati-balaji-temple-ketkawale",
+    "name": "Prati Balaji Temple, Ketkawale",
+    "categories": [
+      "temple"
+    ],
+    "tags": [
+      "temple",
+      "architecture",
+      "family"
+    ],
+    "description": "Temple complex near Ketkawale inspired by Tirupati Balaji temple.",
+    "highlights": [
+      "Temple architecture",
+      "landscaped grounds"
+    ],
+    "location": {
+      "area": "Ketkawale, near Narayanpur, Pune district",
+      "mapQuery": "Prati Balaji Temple Ketkawale Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Private vehicle, taxi or local transport",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "1–2 hours",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://maharashtratourism.gov.in/fort/purandar/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified.",
+        "Source link is for Purandar Fort - replace."
+      ]
+    }
+  },
+  {
+    "slug": "morachi-chincholi",
+    "name": "Morachi Chincholi",
+    "categories": [
+      "other"
+    ],
+    "tags": [
+      "village-tourism",
+      "wildlife",
+      "family",
+      "nature"
+    ],
+    "description": "Rural destination known for peacocks and village-style visitor experiences.",
+    "highlights": [
+      "Peacock sightings by season",
+      "local food and activities"
+    ],
+    "location": {
+      "area": "Chincholi Morachi, Shirur taluka, Pune district",
+      "mapQuery": "Morachi Chincholi Pune district",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Private vehicle, taxi or organised tour",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "Half day",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourist-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "bopdev-ghat-view-areas",
+    "name": "Bopdev Ghat View Areas",
+    "categories": [
+      "nature-scenic"
+    ],
+    "tags": [
+      "viewpoint",
+      "scenic-drive",
+      "nature"
+    ],
+    "description": "Hill road south of Pune with countryside views; roadside stops may be unsafe or informal.",
+    "highlights": [
+      "Hills",
+      "open landscapes",
+      "short scenic drive"
+    ],
+    "location": {
+      "area": "Bopdev Ghat, south of Pune near Kondhwa/Yewalewadi route",
+      "mapQuery": "Bopdev Ghat Pune Maharashtra",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Private vehicle or taxi",
+    "effort": {
+      "level": "easy",
+      "details": "No trek for road views"
+    },
+    "trekSuitability": null,
+    "duration": "60 minutes",
+    "safetyNote": "Roadside stops can be informal or unsafe.",
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourist-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "bhigwan-birdwatching-ujani-backwaters",
+    "name": "Bhigwan Birdwatching / Ujani Backwaters",
+    "categories": [
+      "nature-scenic"
+    ],
+    "tags": [
+      "birdwatching",
+      "nature",
+      "wildlife",
+      "day-trip"
+    ],
+    "description": "Wetland/backwater region known for seasonal migratory birds; local operators may offer boat trips.",
+    "highlights": [
+      "Flamingos and other birds in season",
+      "bird photography"
+    ],
+    "location": {
+      "area": "Bhigwan/Ujani backwaters, Pune district–Solapur border region",
+      "mapQuery": "Bhigwan birdwatching Ujani backwaters Maharashtra",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Vehicle or train to Bhigwan then local transport/operator",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "Half day",
+    "safetyNote": "Use life jackets and responsible boat operators.",
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourist-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "fc-road",
+    "name": "FC Road",
+    "categories": [
+      "other"
+    ],
+    "tags": [
+      "shopping",
+      "food",
+      "city-outing"
+    ],
+    "description": "Central Pune street known for student life, shopping, cafés and casual food.",
+    "highlights": [
+      "Cafés",
+      "street food",
+      "shopping"
+    ],
+    "location": {
+      "area": "Fergusson College Road, Shivajinagar, Pune",
+      "mapQuery": "Fergusson College Road Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Bus, nearby transit, auto/taxi or walk",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "1–3 hours",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourism/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "koregaon-park",
+    "name": "Koregaon Park",
+    "categories": [
+      "couple-points",
+      "other"
+    ],
+    "tags": [
+      "city-outing",
+      "cafes",
+      "shopping",
+      "walk"
+    ],
+    "description": "Neighbourhood known for leafy streets, cafés, restaurants and relaxed urban outings.",
+    "highlights": [
+      "Cafés",
+      "restaurants",
+      "tree-lined streets",
+      "nearby garden"
+    ],
+    "location": {
+      "area": "Koregaon Park, Pune",
+      "mapQuery": "Koregaon Park Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Auto/taxi, bus or private vehicle",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "1–3 hours",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourism/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "osho-teerth-park-osho-garden",
+    "name": "Osho Teerth Park / Osho Garden",
+    "categories": [
+      "garden"
+    ],
+    "tags": [
+      "garden",
+      "nature",
+      "quiet-outing"
+    ],
+    "description": "Landscaped garden in Koregaon Park; public access and hours must be confirmed.",
+    "highlights": [
+      "Landscaped greenery",
+      "quiet walk setting"
+    ],
+    "location": {
+      "area": "Koregaon Park, Pune",
+      "mapQuery": "Osho Teerth Park Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Walk, auto/taxi or bus",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "60 minutes",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourist-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "vishrambaug-wada",
+    "name": "Vishrambaug Wada",
+    "categories": [
+      "history-heritage"
+    ],
+    "tags": [
+      "history",
+      "heritage",
+      "architecture"
+    ],
+    "description": "Historic Peshwa-era wada known for carved wooden architecture and a distinctive balcony.",
+    "highlights": [
+      "Wooden craftsmanship",
+      "historic architecture",
+      "central location"
+    ],
+    "location": {
+      "area": "Sadashiv Peth, Bajirao Road, Pune",
+      "mapQuery": "Vishrambaug Wada Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Walk, bus or auto/taxi",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "60 minutes",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://gsda.maharashtra.gov.in/en-pune-district/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "chakan-fort",
+    "name": "Chakan Fort",
+    "categories": [
+      "history-heritage"
+    ],
+    "tags": [
+      "fort",
+      "history",
+      "heritage"
+    ],
+    "description": "Historic fortification in Chakan associated with regional Maratha history.",
+    "highlights": [
+      "Regional fort history",
+      "short heritage stop"
+    ],
+    "location": {
+      "area": "Chakan, Pune district",
+      "mapQuery": "Chakan Fort Maharashtra",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Vehicle or local transport",
+    "effort": {
+      "level": "easy",
+      "details": "No trek assumed"
+    },
+    "trekSuitability": null,
+    "duration": "60 minutes",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://gsda.maharashtra.gov.in/en-pune-district/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified.",
+        "Source says \"no trek assumed\" - confirm access and condition."
+      ]
+    }
+  },
+  {
+    "slug": "raigad-fort",
+    "name": "Raigad Fort",
+    "categories": [
+      "trekking",
+      "history-heritage"
+    ],
+    "tags": [
+      "fort",
+      "trekking",
+      "history",
+      "weekend"
+    ],
+    "description": "Former capital of the Maratha kingdom; best planned as a separate trip from Pune.",
+    "highlights": [
+      "Historic capital",
+      "fort ruins",
+      "ropeway may operate subject to service status"
+    ],
+    "location": {
+      "area": "Raigad district, Maharashtra (outside Pune district)",
+      "mapQuery": "Raigad Fort Maharashtra",
+      "geo": null,
+      "outsidePuneDistrict": true
+    },
+    "howToReach": "Vehicle/bus to base; trek or ropeway if operating",
+    "effort": {
+      "level": "moderate",
+      "details": "Trek or ropeway if operating"
+    },
+    "trekSuitability": "not_for_children_and_elders",
+    "duration": "Full day",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://maharashtratourism.gov.in/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "kalsubai-peak",
+    "name": "Kalsubai Peak",
+    "categories": [
+      "trekking"
+    ],
+    "tags": [
+      "trekking",
+      "nature",
+      "viewpoint"
+    ],
+    "description": "Highest peak in Maharashtra; demanding hike outside Pune district.",
+    "highlights": [
+      "Summit views",
+      "ladders/steep sections on common route"
+    ],
+    "location": {
+      "area": "Bari village, Ahilyanagar district, Maharashtra",
+      "mapQuery": "Kalsubai Peak Bari village Maharashtra",
+      "geo": null,
+      "outsidePuneDistrict": true
+    },
+    "howToReach": "Vehicle to Bari then trek",
+    "effort": {
+      "level": "challenging",
+      "details": "Yes"
+    },
+    "trekSuitability": "not_for_children_and_elders",
+    "duration": "Full day",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://maharashtratourism.gov.in/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "raireshwar-plateau-and-temple",
+    "name": "Raireshwar Plateau and Temple",
+    "categories": [
+      "trekking",
+      "temple",
+      "history-heritage"
+    ],
+    "tags": [
+      "trekking",
+      "temple",
+      "history",
+      "nature"
+    ],
+    "description": "Historic plateau and temple region known for open grasslands and Maratha history.",
+    "highlights": [
+      "Plateau landscapes",
+      "temple",
+      "seasonal grasslands"
+    ],
+    "location": {
+      "area": "Raireshwar, Bhor region, Pune district",
+      "mapQuery": "Raireshwar Plateau Temple Pune district",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Vehicle to approach point then walk/steps",
+    "effort": {
+      "level": "easy-moderate",
+      "details": "Walking/steps required"
+    },
+    "trekSuitability": "everyone",
+    "duration": "Half day",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourist-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "madhe-ghat",
+    "name": "Madhe Ghat",
+    "categories": [
+      "nature-scenic"
+    ],
+    "tags": [
+      "waterfall",
+      "viewpoint",
+      "nature"
+    ],
+    "description": "Remote seasonal waterfall and valley area in the Sahyadri region; access varies with weather and restrictions.",
+    "highlights": [
+      "Valley views",
+      "seasonal waterfall",
+      "rural mountain drive"
+    ],
+    "location": {
+      "area": "Madhe Ghat, Pune district",
+      "mapQuery": "Madhe Ghat waterfall Pune district",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Vehicle to approach area plus walking; route-dependent",
+    "effort": {
+      "level": "moderate",
+      "details": "Walking/trek may be required"
+    },
+    "trekSuitability": null,
+    "duration": "Half day",
+    "safetyNote": "Unsafe near drops and water in bad weather; remote access.",
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourist-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "savitribai-phule-pune-university-main-campus",
+    "name": "Savitribai Phule Pune University Main Campus",
+    "categories": [
+      "other"
+    ],
+    "tags": [
+      "campus",
+      "architecture",
+      "green-space"
+    ],
+    "description": "Historic university campus with green spaces and institutional architecture; public access is subject to campus rules.",
+    "highlights": [
+      "Institutional heritage",
+      "greenery",
+      "architecture from permitted areas"
+    ],
+    "location": {
+      "area": "Ganeshkhind Road, Pune",
+      "mapQuery": "Savitribai Phule Pune University main campus",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Bus, auto/taxi or vehicle subject to campus access",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "90 minutes",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourism/",
+    "isPublished": false,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified.",
+        "Public access is limited; unpublished until confirmed."
+      ]
+    }
+  },
+  {
+    "slug": "pune-camp-and-mg-road-heritage-walk-area",
+    "name": "Pune Camp and MG Road Heritage Walk Area",
+    "categories": [
+      "history-heritage"
+    ],
+    "tags": [
+      "heritage",
+      "shopping",
+      "food",
+      "walking"
+    ],
+    "description": "Historic cantonment-area streets with older buildings, shopping and food stops.",
+    "highlights": [
+      "Colonial-era streetscape",
+      "shopping",
+      "cafés"
+    ],
+    "location": {
+      "area": "Pune Camp, MG Road, Pune",
+      "mapQuery": "Mahatma Gandhi Road Pune Camp",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Bus, auto/taxi or walk",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "1–3 hours",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourism/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "lonavala-lake-monsoon-lake",
+    "name": "Lonavala Lake / Monsoon Lake",
+    "categories": [
+      "nature-scenic"
+    ],
+    "tags": [
+      "lake",
+      "nature",
+      "seasonal"
+    ],
+    "description": "Seasonal lake area near Lonavala, with scenery varying by rainfall and water level.",
+    "highlights": [
+      "Seasonal water",
+      "greenery",
+      "photography"
+    ],
+    "location": {
+      "area": "Lonavala, Pune district",
+      "mapQuery": "Lonavala Lake Maharashtra",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Private vehicle, taxi or local transport",
+    "effort": {
+      "level": "easy",
+      "details": "No trek for roadside access"
+    },
+    "trekSuitability": null,
+    "duration": "60 minutes",
+    "safetyNote": "Do not enter the lake; stay at safe viewpoints.",
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://pune.gov.in/en/tourist-places/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "mahabaleshwar",
+    "name": "Mahabaleshwar",
+    "categories": [
+      "couple-points",
+      "nature-scenic"
+    ],
+    "tags": [
+      "hill-station",
+      "weekend",
+      "nature",
+      "viewpoint"
+    ],
+    "description": "Hill station known for viewpoints, forests, strawberry farms and cool-weather scenery.",
+    "highlights": [
+      "Arthur's Seat",
+      "Venna Lake area",
+      "seasonal farms"
+    ],
+    "location": {
+      "area": "Mahabaleshwar, Satara district, Maharashtra",
+      "mapQuery": "Mahabaleshwar Maharashtra",
+      "geo": null,
+      "outsidePuneDistrict": true
+    },
+    "howToReach": "Bus, private vehicle or taxi",
+    "effort": {
+      "level": "easy",
+      "details": "No trek for town; individual trails vary"
+    },
+    "trekSuitability": null,
+    "duration": "Overnight or longer",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://maharashtratourism.gov.in/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "panchgani-and-table-land",
+    "name": "Panchgani and Table Land",
+    "categories": [
+      "couple-points",
+      "nature-scenic"
+    ],
+    "tags": [
+      "hill-station",
+      "viewpoint",
+      "nature",
+      "weekend"
+    ],
+    "description": "Hill station known for Table Land plateau and valley views.",
+    "highlights": [
+      "Table Land",
+      "viewpoints",
+      "seasonal strawberry farms"
+    ],
+    "location": {
+      "area": "Panchgani, Satara district, Maharashtra",
+      "mapQuery": "Table Land Panchgani Maharashtra",
+      "geo": null,
+      "outsidePuneDistrict": true
+    },
+    "howToReach": "Bus, private vehicle or taxi",
+    "effort": {
+      "level": "easy-moderate",
+      "details": "No trek for main plateau; walking required"
+    },
+    "trekSuitability": null,
+    "duration": "Overnight or longer",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://maharashtratourism.gov.in/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "matheran",
+    "name": "Matheran",
+    "categories": [
+      "nature-scenic"
+    ],
+    "tags": [
+      "hill-station",
+      "nature",
+      "walking",
+      "weekend"
+    ],
+    "description": "Vehicle-restricted hill station with forest paths, viewpoints and a toy train when operating.",
+    "highlights": [
+      "Forest walks",
+      "viewpoints",
+      "toy train subject to service"
+    ],
+    "location": {
+      "area": "Matheran, Raigad district, Maharashtra",
+      "mapQuery": "Matheran hill station Maharashtra",
+      "geo": null,
+      "outsidePuneDistrict": true
+    },
+    "howToReach": "Train/bus to Neral then local transport; vehicles restricted in core",
+    "effort": {
+      "level": "easy-moderate",
+      "details": "Walking is central to many visits"
+    },
+    "trekSuitability": null,
+    "duration": "Overnight or longer",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://maharashtratourism.gov.in/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "bhandardara-and-arthur-lake",
+    "name": "Bhandardara and Arthur Lake",
+    "categories": [
+      "nature-scenic"
+    ],
+    "tags": [
+      "lake",
+      "waterfall",
+      "nature",
+      "weekend"
+    ],
+    "description": "Lake and mountain destination with seasonal waterfalls and outdoor scenery.",
+    "highlights": [
+      "Arthur Lake",
+      "seasonal waterfalls",
+      "managed campsites"
+    ],
+    "location": {
+      "area": "Bhandardara, Ahilyanagar district, Maharashtra",
+      "mapQuery": "Bhandardara Arthur Lake Maharashtra",
+      "geo": null,
+      "outsidePuneDistrict": true
+    },
+    "howToReach": "Private vehicle, bus to nearby town then local transport",
+    "effort": {
+      "level": "easy",
+      "details": "No trek for lake viewpoints; nearby trails vary"
+    },
+    "trekSuitability": null,
+    "duration": "Overnight or longer",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": "https://maharashtratourism.gov.in/",
+    "isPublished": true,
+    "verification": {
+      "status": "needs_review",
+      "notes": [
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "lenyadri-girijatmaj-ganapati",
+    "name": "Lenyadri Girijatmaj Ganapati",
+    "categories": [
+      "temple",
+      "history-heritage"
+    ],
+    "tags": [
+      "temple",
+      "pilgrimage",
+      "ashtavinayak",
+      "caves"
+    ],
+    "description": "Ashtavinayak temple carved into a Buddhist cave, reached by a long stair climb.",
+    "highlights": [
+      "Rock-cut cave temple",
+      "Ashtavinayak circuit stop",
+      "hill views"
+    ],
+    "location": {
+      "area": "Lenyadri, near Junnar, Pune district",
+      "mapQuery": "Girijatmaj Ganpati Lenyadri Junnar",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Private vehicle or taxi to Lenyadri, then stair climb",
+    "effort": {
+      "level": "moderate",
+      "details": "Long stair climb (about 300 steps - verify)"
+    },
+    "trekSuitability": null,
+    "duration": "2–3 hours",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": null,
+    "isPublished": true,
+    "verification": {
+      "status": "added_needs_review",
+      "notes": [
+        "Added by reviewer (not in original catalogue) - verify every field.",
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "ozar-vighneshwar-ganapati",
+    "name": "Ozar Vighneshwar Ganapati",
+    "categories": [
+      "temple"
+    ],
+    "tags": [
+      "temple",
+      "pilgrimage",
+      "ashtavinayak"
+    ],
+    "description": "Ashtavinayak temple dedicated to Vighneshwar, near Junnar.",
+    "highlights": [
+      "Ashtavinayak circuit stop",
+      "riverside setting"
+    ],
+    "location": {
+      "area": "Ozar, near Junnar, Pune district",
+      "mapQuery": "Vighneshwar Ganpati Ozar Junnar",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Private vehicle, bus or taxi",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "1–2 hours",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": null,
+    "isPublished": true,
+    "verification": {
+      "status": "added_needs_review",
+      "notes": [
+        "Added by reviewer (not in original catalogue) - verify every field.",
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "lavasa",
+    "name": "Lavasa",
+    "categories": [
+      "couple-points",
+      "nature-scenic"
+    ],
+    "tags": [
+      "lake",
+      "couple-outing",
+      "weekend"
+    ],
+    "description": "Planned hill city around Varasgaon lake, popular for lakeside walks and weekend getaways.",
+    "highlights": [
+      "Lakeside promenade",
+      "hill scenery",
+      "cafes"
+    ],
+    "location": {
+      "area": "Lavasa, Mulshi taluka, Pune district",
+      "mapQuery": "Lavasa Pune district",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Private vehicle or taxi",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "Half day",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": null,
+    "isPublished": true,
+    "verification": {
+      "status": "added_needs_review",
+      "notes": [
+        "Added by reviewer (not in original catalogue) - verify every field.",
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "kamshet",
+    "name": "Kamshet",
+    "categories": [
+      "nature-scenic"
+    ],
+    "tags": [
+      "nature",
+      "adventure",
+      "viewpoint"
+    ],
+    "description": "Maval hill area known for paragliding and green valley views.",
+    "highlights": [
+      "Paragliding (seasonal, operator-based)",
+      "valley views"
+    ],
+    "location": {
+      "area": "Kamshet, Maval taluka, Pune district",
+      "mapQuery": "Kamshet paragliding Maval",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Train to Kamshet, or private vehicle/taxi",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "Half day",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": null,
+    "isPublished": true,
+    "verification": {
+      "status": "added_needs_review",
+      "notes": [
+        "Added by reviewer (not in original catalogue) - verify every field.",
+        "Hours, fees and current access not verified."
+      ]
+    }
+  },
+  {
+    "slug": "bund-garden",
+    "name": "Bund Garden",
+    "categories": [
+      "garden"
+    ],
+    "tags": [
+      "garden",
+      "walk",
+      "riverside"
+    ],
+    "description": "Riverside public garden on the Mula-Mutha river in Pune.",
+    "highlights": [
+      "Riverside walkway",
+      "lawns",
+      "central location"
+    ],
+    "location": {
+      "area": "Bund Garden Road, Pune",
+      "mapQuery": "Bund Garden Pune",
+      "geo": null,
+      "outsidePuneDistrict": false
+    },
+    "howToReach": "Bus, auto/taxi or private vehicle",
+    "effort": {
+      "level": "easy",
+      "details": "No trek"
+    },
+    "trekSuitability": null,
+    "duration": "1 hour",
+    "safetyNote": null,
+    "timings": null,
+    "entryFee": null,
+    "bestSeason": null,
+    "images": [],
+    "source": null,
+    "isPublished": true,
+    "verification": {
+      "status": "added_needs_review",
+      "notes": [
+        "Added by reviewer (not in original catalogue) - verify every field.",
+        "Hours, fees and current access not verified."
+      ]
+    }
+  }
+]

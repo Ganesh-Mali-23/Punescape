@@ -1,0 +1,24 @@
+<%- layout("/layouts/boilerplate") %>
+<body>
+  
+
+    <div class="row row-cols-lg-3 row-cols-md-3 row-cols-sm-1" >
+        <% for(place of allPlaces) { %>
+        <a href="/places/<%= place.id %>" class="places-link">
+            <div class="card place-card">
+                <img src="<%= place.images%>" class="card-img-top" alt="Place Image" >
+                <div class="card-img-overlay"></div>
+                <div class="card-body">
+                   <h5 class="card-title"><%= place.name %></h5>
+                   <p class="card-text"><%= place.location.area %></p>
+                   <p class="card-text"><%= place.description %></p>
+                </div>
+            </div>
+            
+        </a>
+        <% } %>
+    </div>
+    
+ 
+</body>
+
