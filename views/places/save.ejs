@@ -1,0 +1,42 @@
+<%- layout("/layouts/boilerplate") %>
+
+<div class="py-4">
+  <h2 class="mb-4 fw-bold">Saved Places</h2>
+  
+  <% if (!places || places.length === 0) { %>
+    <div class="text-center py-5">
+      <h4 class="text-muted">You haven't saved any places yet.</h4>
+      <a href="/places" class="btn btn-outline-danger mt-3">Explore Places</a>
+    </div>
+  <% } else { %>
+    <div class="row row-cols-lg-3 row-cols-md-3 row-cols-sm-1 g-4">
+      <% for (const saved of places) { %>
+        <% if (saved.place) { %>
+          <div class="col">
+            <div class="card place-card h-100 shadow-sm border-0">
+              <a href="/places/<%= saved.place.slug %>" class="places-link text-decoration-none text-dark">
+                <img
+                  src="<%= (saved.place.images && saved.place.images.length > 0) ? (Array.isArray(saved.place.images) ? saved.place.images[0] : saved.place.images) : '' %>"
+                  class="card-img-top"
+                  alt="<%= saved.place.name %>"
+                >
+                <div class="card-body">
+                  <h5 class="card-title fw-bold"><%= saved.place.name %></h5>
+                  <p class="card-text text-muted"><%= saved.place.location?.area || "" %></p>
+                  <p class="card-text"><%= saved.place.description %></p>
+                </div>
+              </a>
+              <div class="card-footer bg-transparent border-0 pt-0 pb-3">
+                <form action="/saved/<%= saved._id %>/delete" method="POST">
+                  <button type="submit" class="btn btn-sm btn-outline-danger w-100">
+                    Remove
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        <% } %>
+      <% } %>
+    </div>
+  <% } %>
+</div>

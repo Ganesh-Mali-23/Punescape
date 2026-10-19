@@ -1,0 +1,115 @@
+<%- layout("/layouts/boilerplate") %>
+
+<div class="container py-5">
+  <div class="row">
+    <div class="card col-md-8 offset-md-2 place-show-card">
+
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2 class="card-title text-center mt-4">
+        <%= place.name %>
+        </h2>
+        <form action="/saved/<%= place.slug %>/save" method="POST">
+            <button type="submit" class="btn btn-outline-primary">
+              <i class="bi bi-bookmark"></i> Save Place
+            </button>
+        </form>
+      </div>
+      
+      
+
+      <!-- Place Image -->
+      <% if (place.images && place.images.length > 0) { %>
+        <img
+          src="<%= place.images[0] %>"
+          class="card-img-top place-show-image"
+          alt="<%= place.name %>"
+        >
+      <% } %>
+
+      <div class="card-body">
+
+        <!-- Categories -->
+        <div class="mb-3">
+          <% place.categories.forEach(category => { %>
+            <span class="badge rounded-pill place-category">
+              <%= category %>
+            </span>
+          <% }) %>
+        </div>
+
+        <!-- Place Details -->
+        <p class="card-text">
+          <strong>About this place:</strong><br>
+          <%= place.description || "Description coming soon." %>
+        </p>
+
+        <ul class="place-details">
+          <li>
+            <strong>Location:</strong>
+            <%= place.location?.area || "Not available" %>
+          </li>
+
+          <% if (place.bestSeason) { %>
+            <li>
+              <strong>Best season:</strong> <%= place.bestSeason %>
+            </li>
+          <% } %>
+
+          <% if (place.timings) { %>
+            <li>
+              <strong>Timings:</strong> <%= place.timings %>
+            </li>
+          <% } %>
+
+          <% if (place.entryFee) { %>
+            <li>
+              <strong>Entry fee:</strong> <%= place.entryFee %>
+            </li>
+          <% } %>
+
+          <% if (place.effort?.level) { %>
+            <li>
+              <strong>Difficulty:</strong> <%= place.effort.level %>
+            </li>
+          <% } %>
+
+          <% if (place.trekSuitability) { %>
+            <li>
+              <strong>Trekking suitability:</strong>
+              <%= place.trekSuitability === "everyone"
+                ? "Suitable for everyone"
+                : "Not recommended for children and elders" %>
+            </li>
+          <% } %>
+        </ul>
+
+        <!-- Highlights -->
+        <% if (place.highlights.length > 0) { %>
+          <h5 class="mt-4">Highlights</h5>
+          <ul>
+            <% place.highlights.forEach(highlight => { %>
+              <li><%= highlight %></li>
+            <% }) %>
+          </ul>
+        <% } %>
+
+        <!-- How to Reach -->
+        <% if (place.howToReach) { %>
+          <h5 class="mt-4">How to Reach</h5>
+          <p><%= place.howToReach %></p>
+        <% } %>
+
+
+        <!-- Tags -->
+        <% if (place.tags.length > 0) { %>
+          <div class="mt-4">
+            <% place.tags.forEach(tag => { %>
+              <span class="badge place-tag">#<%= tag %></span>
+            <% }) %>
+          </div>
+        <% } %>
+
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,10 +1,7 @@
 const mongoose = require("mongoose");
 const { Schema } = mongoose;
 
-/**
- * Category Schema for PuneScape
- * Represents tourism categories (e.g. Trekking, Temples, Nature & Scenic).
- */
+
 const categorySchema = new Schema(
   {
     slug: {
@@ -19,11 +16,6 @@ const categorySchema = new Schema(
       type: String,
       required: [true, "Category name is required"],
       trim: true
-    },
-    icon: {
-      type: String,
-      trim: true,
-      default: null
     },
     description: {
       type: String,

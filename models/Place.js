@@ -51,32 +51,6 @@ const effortSchema = new Schema(
   { _id: false }
 );
 
-/**
- * Verification Sub-Schema
- */
-const verificationSchema = new Schema(
-  {
-    status: {
-      type: String,
-      trim: true,
-      enum: {
-        values: ["needs_review", "added_needs_review", "verified"],
-        message: "{VALUE} is not a valid verification status"
-      },
-      default: "needs_review"
-    },
-    notes: {
-      type: [String],
-      default: []
-    }
-  },
-  { _id: false }
-);
-
-/**
- * Place Schema for PuneScape
- * Represents tourist destinations around Pune, referencing Category documents by ObjectId.
- */
 const placeSchema = new Schema(
   {
     slug: {
@@ -131,11 +105,6 @@ const placeSchema = new Schema(
       },
       default: null
     },
-    duration: {
-      type: String,
-      trim: true,
-      default: null
-    },
     safetyNote: {
       type: String,
       trim: true,
@@ -169,10 +138,6 @@ const placeSchema = new Schema(
       type: Boolean,
       default: true
     },
-    verification: {
-      type: verificationSchema,
-      default: () => ({})
-    }
   },
   {
     timestamps: true,
