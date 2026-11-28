@@ -27,7 +27,12 @@
     <% for(place of allPlaces) { %>
     <a href="/places/<%= place.slug %>" class="places-link">
         <div class="card place-card">
-            <img src="<%= place.images%>" class="card-img-top" alt="Place Image" >
+            <% const cardImage = Array.isArray(place.images) ? place.images.find(img => typeof img === "string" && img.trim().length > 0) : null; %>
+            <% if (cardImage) { %>
+                <img src="<%= cardImage %>" class="card-img-top" alt="<%= place.name %>" >
+            <% } else { %>
+                <div class="card-img-top d-flex align-items-center justify-content-center text-muted">No Image</div>
+            <% } %>
             <div class="card-img-overlay"></div>
             <div class="card-body">
                <h5 class="card-title"><%= place.name %></h5>

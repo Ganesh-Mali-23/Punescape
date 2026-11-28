@@ -151,6 +151,5 @@ placeSchema.index({ isPublished: 1 });
 placeSchema.index({ "location.outsidePuneDistrict": 1 });
 placeSchema.index({ tags: 1 });
 
-const Place = mongoose.model("Place", placeSchema);
+module.exports = mongoose.models.Place || mongoose.model("Place", placeSchema);
 
-module.exports = Place;

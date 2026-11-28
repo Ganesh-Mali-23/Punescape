@@ -1,11 +1,13 @@
 <header>
   <nav class="navbar sticky-top" id="main-nav">
-    <a href="/" class="brand">
+    <a href="/" class="brand" >
       <span>Punescape</span>
     </a>
     <ul class="nav-links">
-      <li><a href="/saved">Saved</a></li>
-      <li><a href="/places">Explore Places</a></li>
+      <li><a href="/places">Explore places</a></li>
+      <% if (currUser) { %>
+        <li><a href="/saved">Saveds</a></li>
+      <% } %>
       <% if (!currUser) { %>
         <li><a href="/login">Login</a></li>
         <li><a href="/signup">Sign Up</a></li>
