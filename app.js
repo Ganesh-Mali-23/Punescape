@@ -20,7 +20,7 @@ const savedRouter = require("./routes/save.js");
 const userRouter = require("./routes/user.js");
 
 const PORT = 8080;
-const MONGO_URL = "mongodb://127.0.0.1:27017/punescape";
+const MONGO_URL = process.env.MONGO_URL1;
 
 main()
   .then(() => {
